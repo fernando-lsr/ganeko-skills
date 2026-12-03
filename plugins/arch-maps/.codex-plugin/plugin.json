@@ -1,0 +1,11 @@
+{
+  "name": "arch-maps",
+  "version": "0.1.0",
+  "description": "Generate architecture diagrams and flow maps from repository code.",
+  "license": "MIT",
+  "skills": "./skills",
+  "interface": {
+    "displayName": "Architecture Maps",
+    "shortDescription": "Generate architecture diagrams and flow maps from repository code."
+  }
+}

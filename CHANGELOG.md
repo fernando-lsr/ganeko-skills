@@ -1,6 +1,10 @@
 # Changelog
 
-## Unreleased
+## Codex edition
+
+- Ported `lesson`, `quiz`, and `arch-maps` as independently installable plugins in the Ganeko Skills marketplace for Codex.
+
+## Upstream history
 
 ### Changed
 - README is a catalog: skills grouped by job, a README per skill, banner and HLD generated from one `CATALOG` list.
