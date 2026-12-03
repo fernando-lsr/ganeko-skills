@@ -1,0 +1,11 @@
+{
+  "name": "quiz",
+  "version": "0.1.0",
+  "description": "Test your understanding of a pull request, code, document, or concept.",
+  "license": "MIT",
+  "skills": "./skills",
+  "interface": {
+    "displayName": "Quiz",
+    "shortDescription": "Test your understanding of a pull request, code, document, or concept."
+  }
+}

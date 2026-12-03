@@ -1,0 +1,11 @@
+{
+  "name": "lesson",
+  "version": "0.1.0",
+  "description": "Create a visual HTML lesson about one technical concept.",
+  "license": "MIT",
+  "skills": "./skills",
+  "interface": {
+    "displayName": "Lesson",
+    "shortDescription": "Create a visual HTML lesson about one technical concept."
+  }
+}
